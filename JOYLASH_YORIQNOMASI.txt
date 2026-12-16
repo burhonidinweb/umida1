@@ -1,0 +1,35 @@
+ «XAVFSIZ INTERNET VIRTUAL CLUBI» SAYTINI INTERNETGA JOYLASH
+=========================================================
+
+Ushbu papka (Platforma_sayt) tayyor sayt. Uni hech narsani o‘zgartirmasdan internetga joylash mumkin.
+Kompyuterda ko‘rish uchun index.html faylini brauzerda oching.
+
+
+1-USUL. VERCEL (hozirgi umida-nine.vercel.app manzilini saqlash uchun)
+-------------------------------------------------------------------------
+1. github.com saytida hisobingizga kiring va «New repository» tugmasini bosing. Nomi: platforma-sayt.
+2. Ochilgan sahifada «uploading an existing file» havolasini bosing.
+3. Platforma_sayt papkasi ICHIDAGI barcha fayl va papkalarni sahifaga sudrab tashlang, «Commit changes» tugmasini bosing.
+4. vercel.com saytida hisobingizga kiring.
+   - Eski «umida-nine» loyihasini ochib, Settings → Git bo‘limida yangi platforma-sayt omborini ulang; yoki
+   - «Add New → Project» orqali platforma-sayt omborini tanlab, «Deploy» tugmasini bosing.
+5. Bir daqiqadan so‘ng sayt ishga tushadi.
+
+
+2-USUL. NETLIFY DROP (eng oddiy, lekin manzil yangi bo‘ladi)
+------------------------------------------------------------
+1. app.netlify.com/drop sahifasini oching.
+2. Platforma_sayt papkasini butunligicha sahifaga sudrab tashlang.
+3. Sayt darhol ishga tushadi. Doimiy saqlash uchun ro‘yxatdan o‘ting va manzilni o‘zgartiring.
+
+
+GOOGLE FORMS ORQALI NATIJALARNI YIG‘ISH (ixtiyoriy)
+---------------------------------------------------
+Saytdagi test va so‘rovnoma natijani faqat talabaning o‘z qurilmasida hisoblaydi va hech qayerga yubormaydi.
+Natijalarni tadqiqot uchun yig‘moqchi bo‘lsangiz:
+1. «Platforma uchun/Google_Forms_skript.txt» yordamida shakllarni yarating.
+2. assets/js/baholash.js faylini oching va 3-qatordagi
+      var GOOGLE_FORMS = { test: '', survey: '' };
+   qatoriga talabalar uchun havolalarni qo‘ying, masalan:
+      var GOOGLE_FORMS = { test: 'https://forms.gle/...', survey: 'https://forms.gle/...' };
+3. Shunda natija sahifasida «Natijani tadqiqotchiga yuborish» tugmasi paydo bo‘ladi.
